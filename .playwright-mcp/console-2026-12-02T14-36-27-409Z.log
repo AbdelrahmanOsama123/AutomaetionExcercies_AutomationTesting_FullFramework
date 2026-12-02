@@ -1,0 +1,13 @@
+[     320ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://demo.automationtesting.in/Register.html:1
+[     637ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://demo.automationtesting.in/favicon.ico:1
+[    3534ms] [ERROR] Failed to load resource: the server responded with a status of 405 () @ https://demo.automationtesting.in/hcdn-cgi/jschallenge-validate:1
+[   31282ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://demo.automationtesting.in/Register.html:1
+[   31282ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://demo.automationtesting.in/Register.html:1
+[   31568ms] [ERROR] Access to XMLHttpRequest at 'https://restcountries.eu/rest/v1/all' from origin 'https://demo.automationtesting.in' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://demo.automationtesting.in/Register.html:1
+[   31569ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://restcountries.eu/rest/v1/all:1
+[   31576ms] [LOG] error occured @ https://demo.automationtesting.in/angcontroller.js:356
+[   31576ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.mlab.com/api/1/databases/userdetails/collections/newtable?apiKey=YEX0M2QMPd7JWJw_ipMB3a5gDddt4B_X:1
+[   31821ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.mlab.com/api/1/databases/userdetails/collections/newtable?apiKey=YEX0M2QMPd7JWJw_ipMB3a5gDddt4B_X:1
+[   37436ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:2
+[   37529ms] [DIR] SyntaxError @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:2
+[   39510ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ https://js.ad-score.com/score.min.js?pid=1000941&tt=g:2

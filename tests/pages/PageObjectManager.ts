@@ -3,6 +3,7 @@ import { LoginPage } from './LoginPage';
 import { HomePage } from './HomePage';
 import { RegisterPage } from './RegisterPage';
 import { ContactUsPage } from './ContactUsPage';
+import { DemoRegisterPage } from './DemoRegisterPage';
 
 
 export class PageObjectManager {
@@ -11,6 +12,7 @@ export class PageObjectManager {
     readonly homePage : HomePage;
     readonly registerPage : RegisterPage;
     readonly contactUsPage : ContactUsPage;
+    readonly demoRegisterPage : DemoRegisterPage;
     readonly url : string = "https://automationexercise.com/";
 
     constructor(page : Page){
@@ -19,6 +21,7 @@ export class PageObjectManager {
         this.homePage = new HomePage(page);
         this.registerPage = new RegisterPage(page);
         this.contactUsPage = new ContactUsPage(page);
+        this.demoRegisterPage = new DemoRegisterPage(page);
     }
 
     async openWebsite(){
@@ -39,5 +42,9 @@ export class PageObjectManager {
 
     getCotnactUsPage(){
         return this.contactUsPage;
+    }
+
+    getDemoRegisterPage(){
+        return this.demoRegisterPage;
     }
 }

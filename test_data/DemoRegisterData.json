@@ -1,0 +1,45 @@
+{
+  "allFieldsNewEmail": {
+    "firstName": "Abdelrahman",
+    "lastName": "Osama",
+    "address": "Giza, Egypt",
+    "emailAddress": "abdelrahman.demo.new@example.com",
+    "phone": "01012345678",
+    "password": "Test@123456",
+    "confirmPassword": "Test@123456",
+    "gender": "Male",
+    "hobbies": ["Cricket", "Movies"],
+    "language": "English",
+    "skill": "Java",
+    "country": "Egypt",
+    "year": "1999",
+    "month": "May",
+    "day": "5"
+  },
+  "mandatoryOnlyNewEmail": {
+    "firstName": "Sara",
+    "lastName": "Ahmed",
+    "address": "Cairo, Egypt",
+    "emailAddress": "sara.demo.mandatory@example.com",
+    "phone": "01098765432",
+    "password": "Test@654321",
+    "confirmPassword": "Test@654321"
+  },
+  "existingEmail": {
+    "firstName": "Mona",
+    "lastName": "Ali",
+    "address": "Alexandria, Egypt",
+    "emailAddress": "existing.demo@example.com",
+    "phone": "01123456789",
+    "password": "Test@112233",
+    "confirmPassword": "Test@112233",
+    "gender": "FeMale",
+    "hobbies": ["Hockey"],
+    "language": "Arabic",
+    "skill": "Python",
+    "country": "Egypt",
+    "year": "1995",
+    "month": "October",
+    "day": "10"
+  }
+}
